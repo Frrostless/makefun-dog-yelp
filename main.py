@@ -10,15 +10,21 @@ anchors, named neighbours with quoted speech, household rules the
 owner executes) and prescreened with a selector trained on finished
 one-liner fields; the final pick follows the judge brief: a fresh
 observation in the dog's own reasoning, the joke landing early,
-and a Yelp verdict shape. This version: the owner tells the neighbour the dog never begs
-while the dog sits under the table with a 9-year begging record -
-two stars for the perjury, five for the loyalty, a split rating.
+and a Yelp verdict shape. This version: a split rating - one star
+for the 5 a.m. kettle, five for the crumb dropped "by accident"
+while it boils; the dog's reasoning lands mid-line: the accident
+has a schedule, and the dog respects it. The complaint, the
+verdict flip and the reason to stay all sit in one household
+detail, which is what the brief asks the line to pin down. The
+selector scored this line in its head band (0.511); the walk and
+perjury variants stay in the repository as round reserves, to be
+swapped in only on real round evidence of five points or more.
 """
 
 LINE = (
-    'He told the neighbour "he never begs," while I sat under the '
-    "table with a 9-year begging record. Two stars for perjury, 5 "
-    "for loyalty."
+    'One star for the 5 a.m. kettle, 5 for the crumb he drops '
+    '"by accident" while it boils. The accident has a schedule. '
+    "I respect it."
 )
 
 
