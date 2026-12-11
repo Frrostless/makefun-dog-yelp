@@ -10,21 +10,28 @@ anchors, named neighbours with quoted speech, household rules the
 owner executes) and prescreened with a selector trained on finished
 one-liner fields; the final pick follows the judge brief: a fresh
 observation in the dog's own reasoning, the joke landing early,
-and a Yelp verdict shape. This version: a split rating - one star
-for the 5 a.m. kettle, five for the crumb dropped "by accident"
-while it boils; the dog's reasoning lands mid-line: the accident
-has a schedule, and the dog respects it. The complaint, the
-verdict flip and the reason to stay all sit in one household
-detail, which is what the brief asks the line to pin down. The
-selector scored this line in its head band (0.511); the walk and
-perjury variants stay in the repository as round reserves, to be
-swapped in only on real round evidence of five points or more.
+and a Yelp verdict shape. This version takes a different cluster
+from the round 1 kettle line, which scored 58.937% at rank 409 of
+1973 and showed that a charm-led flip alone was not enough to
+separate from the field. Here the dog acts as an auditor of its
+own dinner: the owner weighs the bowl and rounds the reading up
+to 180 grams with a spoken "close enough", while the dog has
+already read 162 on the scale and quietly computes the 18-gram
+gap itself, without needing anyone to explain the shortfall. The four-star verdict lands first, the mechanism (the
+rounding, the true number, the subtraction) carries the middle,
+and the closing line converts the missing grams into the only
+currency the dog actually lost, its dignity. That structure gives
+a mechanism-led challenger rather than another mood-led flip: the
+complaint is provable inside the line, the numbers do the work,
+and the reason to stay is implied by a dog that keeps auditing
+instead of leaving. The selector scored this line 0.533, around
+the 99th percentile of its training distribution, which made it
+the round 2 final pick ahead of the reserve variant.
 """
 
 LINE = (
-    'One star for the 5 a.m. kettle, 5 for the crumb he drops '
-    '"by accident" while it boils. The accident has a schedule. '
-    "I respect it."
+    'Four stars: he weighed my dinner, said "close enough" at 180 grams, '
+    'and I watched the scale say 162. I ate the 18-gram difference in dignity.'
 )
 
 
