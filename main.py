@@ -10,15 +10,15 @@ anchors, named neighbours with quoted speech, household rules the
 owner executes) and prescreened with a selector trained on finished
 one-liner fields; the final pick follows the judge brief: a fresh
 observation in the dog's own reasoning, the joke landing early,
-and a Yelp verdict shape. This version: the 5 a.m. kettle earns one
-star, the crumb dropped "by accident" while it boils earns five,
-and the dog notices the accident keeps a schedule.
+and a Yelp verdict shape. This version: a promised 10-minute Monday walk becomes 47 minutes
+because a park bench had "good light" - a computable over-delivery
+the dog rates five stars, confused.
 """
 
 LINE = (
-    "One star for the 5 a.m. kettle, 5 for the crumb he drops "
-    '"by accident" while it boils. The accident has a schedule. '
-    "I respect it."
+    "He promised a 10-minute walk on Monday and delivered 47 "
+    'minutes because the park bench had "good light." Five stars, '
+    "confused."
 )
 
 
