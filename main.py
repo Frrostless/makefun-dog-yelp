@@ -10,28 +10,29 @@ anchors, named neighbours with quoted speech, household rules the
 owner executes) and prescreened with a selector trained on finished
 one-liner fields; the final pick follows the judge brief: a fresh
 observation in the dog's own reasoning, the joke landing early,
-and a Yelp verdict shape. This version takes a different cluster
-from the round 1 kettle line, which scored 58.937% at rank 409 of
-1973 and showed that a charm-led flip alone was not enough to
-separate from the field. Here the dog acts as an auditor of its
-own dinner: the owner weighs the bowl and rounds the reading up
-to 180 grams with a spoken "close enough", while the dog has
-already read 162 on the scale and quietly computes the 18-gram
-gap itself, without needing anyone to explain the shortfall. The four-star verdict lands first, the mechanism (the
-rounding, the true number, the subtraction) carries the middle,
-and the closing line converts the missing grams into the only
-currency the dog actually lost, its dignity. That structure gives
-a mechanism-led challenger rather than another mood-led flip: the
-complaint is provable inside the line, the numbers do the work,
-and the reason to stay is implied by a dog that keeps auditing
-instead of leaving. The selector scored this line 0.533, around
-the 99th percentile of its training distribution, which made it
-the round 2 final pick ahead of the reserve variant.
+and a Yelp verdict shape. This reserve version uses a different
+cluster from both the round 1 kettle line (58.937%, rank 409 of
+1973) and the round 2 scale-audit pick: a named second person,
+the vet, delivers a quoted verdict, the owner answers with a
+softer quoted verdict of his own, and the dog then measures what
+actually changed at home. The two quoted phrases do the setup
+work in the dog's hearing, "overweight" against "sturdy", so the
+reader sees the owner translate a medical judgment into a
+compliment while the dog keeps the receipt. The complaint lands
+as a countable household difference, a dinner smaller by exactly
+one spoon, which is small enough to sound petty and precise
+enough to sound proven. The closing beat gives the spoon the
+knowledge the owner will not admit to, so the dog's reasoning
+ends on a quiet witness rather than a direct accusation, which
+keeps the two-star verdict dry instead of bitter. The selector scored
+this line 0.512, in the head band but below the scale-audit
+version, so it stays as a reserve from a distinct cluster, ready
+to swap in only on real round evidence rather than on taste.
 """
 
 LINE = (
-    'Four stars: he weighed my dinner, said "close enough" at 180 grams, '
-    'and I watched the scale say 162. I ate the 18-gram difference in dignity.'
+    '2 stars: the vet said "he\'s overweight," he said "he\'s sturdy," '
+    'and at home my dinner shrank by exactly one spoon. The spoon knows.'
 )
 
 
